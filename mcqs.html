@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>MCQs Practice - Knowledge Point</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #11998e, #38ef7d);
+      color: white;
+      text-align: center;
+      padding-top: 55px;
+      padding-bottom: 70px;
+    }
+
+    /* NAV BAR */
+    .navbar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      background: rgba(0,0,0,0.85);
+      display: flex;
+      justify-content: space-around;
+      padding: 12px 5px;
+      z-index: 1000;
+    }
+
+    .navbar a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 14px;
+    }
+
+    .navbar a:hover {
+      color: #00f2fe;
+    }
+
+    h1 {
+      font-size: 38px;
+      margin-top: 10px;
+    }
+
+    .box {
+      background: rgba(0,0,0,0.3);
+      width: 90%;
+      max-width: 750px;
+      margin: 15px auto;
+      padding: 15px;
+      border-radius: 15px;
+      text-align: left;
+    }
+
+    .q {
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    button.option {
+      display: block;
+      width: 100%;
+      margin: 5px 0;
+      padding: 10px;
+      border: none;
+      border-radius: 20px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .submit-btn {
+      width: 220px;
+      padding: 10px;
+      margin: 20px;
+      border: none;
+      border-radius: 20px;
+      background: white;
+      color: #11998e;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .result {
+      font-size: 22px;
+      font-weight: bold;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- NAV BAR -->
+<div class="navbar">
+  <a href="index.html">Home</a>
+  <a href="courses.html">Courses</a>
+  <a href="mcqs.html">MCQs</a>
+  <a href="notes.html">Notes</a>
+  <a href="contact.html">Contact</a>
+</div>
+
+<h1>MCQs Test 🧠</h1>
+
+<!-- SOUND -->
+<audio id="correctSound" src="https://www.soundjay.com/buttons/sounds/button-3.mp3"></audio>
+<audio id="wrongSound" src="https://www.soundjay.com/buttons/sounds/button-10.mp3"></audio>
+
+<!-- QUESTIONS -->
+
+<div class="box">
+  <div class="q">1. Identify correct sentence:</div>
+  <button class="option" onclick="answer(this,'q1',false)">He go to school daily</button>
+  <button class="option" onclick="answer(this,'q1',true)">He goes to school daily</button>
+  <button class="option" onclick="answer(this,'q1',false)">He going school daily</button>
+  <button class="option" onclick="answer(this,'q1',false)">He gone school daily</button>
+</div>
+
+<div class="box">
+  <div class="q">2. Capital of Switzerland?</div>
+  <button class="option" onclick="answer(this,'q2',true)">Bern</button>
+  <button class="option" onclick="answer(this,'q2',false)">Zurich</button>
+  <button class="option" onclick="answer(this,'q2',false)">Geneva</button>
+  <button class="option" onclick="answer(this,'q2',false)">Basel</button>
+</div>
+
+<div class="box">
+  <div class="q">3. Chemical symbol of Tungsten?</div>
+  <button class="option" onclick="answer(this,'q3',true)">W</button>
+  <button class="option" onclick="answer(this,'q3',false)">Tu</button>
+  <button class="option" onclick="answer(this,'q3',false)">Tg</button>
+  <button class="option" onclick="answer(this,'q3',false)">Tm</button>
+</div>
+
+<div class="box">
+  <div class="q">4. Who proposed Theory of Relativity?</div>
+  <button class="option" onclick="answer(this,'q4',true)">Albert Einstein</button>
+  <button class="option" onclick="answer(this,'q4',false)">Newton</button>
+  <button class="option" onclick="answer(this,'q4',false)">Tesla</button>
+  <button class="option" onclick="answer(this,'q4',false)">Bohr</button>
+</div>
+
+<div class="box">
+  <div class="q">5. Which is NOT a programming language?</div>
+  <button class="option" onclick="answer(this,'q5',false)">Python</button>
+  <button class="option" onclick="answer(this,'q5',false)">Java</button>
+  <button class="option" onclick="answer(this,'q5',true)">HTTP</button>
+  <button class="option" onclick="answer(this,'q5',false)">C++</button>
+</div>
+
+<div class="box">
+  <div class="q">6. DNA full form?</div>
+  <button class="option" onclick="answer(this,'q6',true)">Deoxyribonucleic Acid</button>
+  <button class="option" onclick="answer(this,'q6',false)">Digital Network Access</button>
+  <button class="option" onclick="answer(this,'q6',false)">Data Network Analysis</button>
+  <button class="option" onclick="answer(this,'q6',false)">None</button>
+</div>
+
+<div class="box">
+  <div class="q">7. Largest ocean?</div>
+  <button class="option" onclick="answer(this,'q7',true)">Pacific Ocean</button>
+  <button class="option" onclick="answer(this,'q7',false)">Atlantic</button>
+  <button class="option" onclick="answer(this,'q7',false)">Indian</button>
+  <button class="option" onclick="answer(this,'q7',false)">Arctic</button>
+</div>
+
+<div class="box">
+  <div class="q">8. CPU is part of?</div>
+  <button class="option" onclick="answer(this,'q8',true)">Computer</button>
+  <button class="option" onclick="answer(this,'q8',false)">Car</button>
+  <button class="option" onclick="answer(this,'q8',false)">Mobile battery</button>
+  <button class="option" onclick="answer(this,'q8',false)">Television only</button>
+</div>
+
+<div class="box">
+  <div class="q">9. HCl is?</div>
+  <button class="option" onclick="answer(this,'q9',true)">Hydrochloric Acid</button>
+  <button class="option" onclick="answer(this,'q9',false)">Hydrogen Chloride Light</button>
+  <button class="option" onclick="answer(this,'q9',false)">Helium Compound</button>
+  <button class="option" onclick="answer(this,'q9',false)">None</button>
+</div>
+
+<div class="box">
+  <div class="q">10. Fastest land animal?</div>
+  <button class="option" onclick="answer(this,'q10',true)">Cheetah</button>
+  <button class="option" onclick="answer(this,'q10',false)">Lion</button>
+  <button class="option" onclick="answer(this,'q10',false)">Tiger</button>
+  <button class="option" onclick="answer(this,'q10',false)">Leopard</button>
+</div>
+
+<div class="box">
+  <div class="q">11. Which gas is most abundant in air?</div>
+  <button class="option" onclick="answer(this,'q11',true)">Nitrogen</button>
+  <button class="option" onclick="answer(this,'q11',false)">Oxygen</button>
+  <button class="option" onclick="answer(this,'q11',false)">Carbon Dioxide</button>
+  <button class="option" onclick="answer(this,'q11',false)">Hydrogen</button>
+</div>
+
+<div class="box">
+  <div class="q">12. Who is founder of Microsoft?</div>
+  <button class="option" onclick="answer(this,'q12',true)">Bill Gates</button>
+  <button class="option" onclick="answer(this,'q12',false)">Steve Jobs</button>
+  <button class="option" onclick="answer(this,'q12',false)">Elon Musk</button>
+  <button class="option" onclick="answer(this,'q12',false)">Mark Zuckerberg</button>
+</div>
+
+<div class="box">
+  <div class="q">13. Unit of electric current?</div>
+  <button class="option" onclick="answer(this,'q13',true)">Ampere</button>
+  <button class="option" onclick="answer(this,'q13',false)">Volt</button>
+  <button class="option" onclick="answer(this,'q13',false)">Ohm</button>
+  <button class="option" onclick="answer(this,'q13',false)">Watt</button>
+</div>
+
+<div class="box">
+  <div class="q">14. HTML stands for?</div>
+  <button class="option" onclick="answer(this,'q14',true)">Hyper Text Markup Language</button>
+  <button class="option" onclick="answer(this,'q14',false)">High Text Machine Language</button>
+  <button class="option" onclick="answer(this,'q14',false)">Hyper Tool Multi Language</button>
+  <button class="option" onclick="answer(this,'q14',false)">None</button>
+</div>
+
+<div class="box">
+  <div class="q">15. Pakistan currency?</div>
+  <button class="option" onclick="answer(this,'q15',true)">Rupee</button>
+  <button class="option" onclick="answer(this,'q15',false)">Dollar</button>
+  <button class="option" onclick="answer(this,'q15',false)">Riyal</button>
+  <button class="option" onclick="answer(this,'q15',false)">Dinar</button>
+</div>
+
+<!-- SUBMIT -->
+<button class="submit-btn" onclick="showResult()">Submit Test</button>
+
+<div class="result" id="result"></div>
+
+<script>
+let score = 0;
+let answered = {};
+
+function playSound(type) {
+  if(type === "correct"){
+    document.getElementById("correctSound").play();
+  } else {
+    document.getElementById("wrongSound").play();
+  }
+}
+
+function answer(btn, q, isCorrect) {
+  if(answered[q]) return;
+
+  answered[q] = true;
+
+  if(isCorrect){
+    score++;
+    btn.style.background = "green";
+    playSound("correct");
+  } else {
+    btn.style.background = "red";
+    playSound("wrong");
+  }
+}
+
+function showResult() {
+  document.getElementById("result").innerHTML =
+    "Your Score: " + score + " / 15";
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Study Notes - Knowledge Point</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #ff9966, #ff5e62);
+      color: white;
+      padding-top: 55px;
+      padding-bottom: 60px;
+      text-align: center;
+    }
+
+    /* TOP NAV BAR (same for all pages) */
+    .navbar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      background: rgba(0,0,0,0.85);
+      display: flex;
+      justify-content: space-around;
+      padding: 12px 5px;
+      z-index: 1000;
+    }
+
+    .navbar a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 14px;
+    }
+
+    .navbar a:hover {
+      color: #ffcc00;
+    }
+
+    h1 {
+      font-size: 40px;
+      margin-top: 10px;
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.5);
+    }
+
+    .intro {
+      background: rgba(0,0,0,0.3);
+      width: 90%;
+      max-width: 700px;
+      margin: 20px auto;
+      padding: 15px;
+      border-radius: 15px;
+    }
+
+    .card {
+      background: rgba(0,0,0,0.25);
+      width: 85%;
+      max-width: 500px;
+      margin: 15px auto;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0px 4px 12px rgba(0,0,0,0.3);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+      background: rgba(0,0,0,0.4);
+    }
+
+    .title {
+      font-size: 20px;
+      font-weight: bold;
+      margin-bottom: 8px;
+    }
+
+    .desc {
+      font-size: 14px;
+      opacity: 0.9;
+    }
+
+    a {
+      text-decoration: none;
+      color: white;
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- NAV BAR (same as index) -->
+  <div class="navbar">
+    <a href="index.html">Home</a>
+    <a href="courses.html">Courses</a>
+    <a href="mcqs.html">MCQs</a>
+    <a href="notes.html">Notes</a>
+    <a href="contact.html">Contact</a>
+  </div>
+
+  <h1>Study Notes 📚</h1>
+
+  <div class="intro">
+    <p>
+      Welcome to Study Notes section.  
+      Select any category to start learning in a structured way.
+    </p>
+  </div>
+
+  <a href="englishnotes.html">
+    <div class="card">
+      <div class="title">🗣 English Spoken Notes</div>
+      <div class="desc">Improve speaking, grammar, and fluency skills.</div>
+    </div>
+  </a>
+
+  <a href="currentaffairs.html">
+    <div class="card">
+      <div class="title">📰 Current Affairs</div>
+      <div class="desc">Daily national and international updates.</div>
+    </div>
+  </a>
+
+  <a href="sciencenotes.html">
+    <div class="card">
+      <div class="title">🔬 Science Notes</div>
+      <div class="desc">Basic to advanced science concepts explained simply.</div>
+    </div>
+  </a>
+
+</body>
+</html>
